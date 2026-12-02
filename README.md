@@ -1,1 +1,1 @@
-# VBizStock
+# VBizStock Deploy Online
