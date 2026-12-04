@@ -170,14 +170,15 @@ body {
   display: grid;
   place-items: center;
   padding: 24px;
-  background: linear-gradient(135deg, #f5f7fb, #eeecff);
+  background: linear-gradient(#11182766, #11182766),
+    url("login-background.jpeg") center / cover no-repeat;
 }
 .auth-card {
   width: min(420px, 100%);
   padding: 32px;
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: #fff;
+  background: linear-gradient(#0051ff66, #14377f66);
   box-shadow: 0 16px 50px #27324a12;
 }
 .auth-brand {
