@@ -40,7 +40,7 @@ const db = { query: (sql, params) => pool.query(toPg(sql), params) };
 
 
 
-/* Schema lives in db/VBizStock_DB.sql: run it once in the Supabase SQL Editor. */
+/* Schema lives in database/supabase_schema.sql: run it once in the Supabase SQL Editor. */
 
 async function withTx(fn) {
   const client = await pool.connect();
