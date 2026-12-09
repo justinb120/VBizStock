@@ -2,7 +2,7 @@
 
 React (Vite) frontend · Express API as Vercel serverless functions · PostgreSQL on Supabase.
 
-Live site: https://vbizstock.vercel.app/
+Live site: https://vbizstock-finalver.vercel.app/
 
 ## Data
 - Database: the original project export (MySQL) was converted to PostgreSQL and hosted on Supabase.
